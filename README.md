@@ -17,7 +17,7 @@ where the models look (Grad-CAM, temporal masking) and how reliable the differen
 
 **Main findings.**
 - Image CNNs are competitive but **not consistently better** than the same numbers: the differences are small,
-  change sign with the horizon and the target, and images take about 16-20 times longer to train.
+  change sign with the horizon and the target, and images take about 15-20 times longer to train.
 - Image and numerical models take their information from the same place: **the most recent bars** of the window.
 - This dependence is much stronger with the official FI-2010 labels than with forward-only labels, which suggests
   that the official labels are closely tied to the price move already visible at the end of the window
@@ -61,8 +61,8 @@ The result folders keep the names that the notebooks read and write, so every no
 |---|---|
 | Data processing (segments, bars, images, numbers, labels) | `code/fi2010_images.py`, `code/build_manifest.py`, `code/export_all.py`, notebook 1 |
 | Alternative targets | `code/forward_labels.py` (notebook 4), `code/forward_matched_labels.py` (notebook 5) |
-| Model definition (CNN2D, CNN1D) | `code/fi2010_dataset.py`; the same definitions in notebook 2, section "Models" |
-| Training (Adam, class-weighted loss, early stopping) | notebook 2, section "Training"; reused unchanged in notebooks 4 and 5 |
+| Model definition (CNN2D, CNN1D) | code/fi2010_dataset.py; the same definitions in notebook 2, section 3 |
+| Training (Adam, class-weighted loss, early stopping) | notebook 2, sections 4 and 6; reused unchanged in notebooks 4 and 5 |
 | Evaluation (macro-F1, per class, baselines, bootstrap) | notebooks 2, 4 and 5 |
 | Interpretability (Grad-CAM, masking) | notebook 3, `code/temporal_masking.py` |
 
@@ -142,8 +142,7 @@ Test macro-F1, representation A, mean of 3 seeds. Values are comparable only **w
 | Forward, matched (h = k/10 rows) | 10 | 0.398 | 0.383 | 0.370 |
 | Forward, matched (h = k/10 rows) | 100 | 0.464 | 0.458 | 0.463 |
 
-Macro-F1 lost by the image CNN when the last 5 of 20 bars are masked (A, k = 10): **0.335** with the official labels,
-0.120 with forward long labels, 0.091 with forward matched labels. Older bars matter very little (below 0.01).
+Macro-F1 lost by the image CNN when the last 5 of 20 bars are masked (A, k = 10): **0. Older bars matter very little (at most 0.006 with the official labels and 0.024 with the forward labels).
 
 Full tables: `results/table_macro_f1.csv`, `results_forward/table_macro_f1_forward.csv`,
 `results_forward_matched_corrected/table_macro_f1_forward_matched.csv`; bootstrap intervals in
