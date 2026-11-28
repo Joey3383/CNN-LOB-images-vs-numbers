@@ -1,0 +1,13 @@
+representation,sample_index,true_class,predicted_class,k,seed,figure
+A,23909,Up,Up,10,0,activation_maps_Up.png
+A,16957,Stationary,Stationary,10,0,activation_maps_Stationary.png
+A,14657,Down,Down,10,0,activation_maps_Down.png
+B,7710,Up,Up,10,0,activation_maps_B_Up.png
+B,8210,Stationary,Stationary,10,0,activation_maps_B_Stationary.png
+B,633,Down,Down,10,0,activation_maps_B_Down.png
+Bx,624,Up,Up,10,0,activation_maps_Bx_Up.png
+Bx,718,Stationary,Stationary,10,0,activation_maps_Bx_Stationary.png
+Bx,6234,Down,Down,10,0,activation_maps_Bx_Down.png
+C,22427,Up,Up,10,0,activation_maps_C_Up.png
+C,16477,Stationary,Stationary,10,0,activation_maps_C_Stationary.png
+C,24463,Down,Down,10,0,activation_maps_C_Down.png

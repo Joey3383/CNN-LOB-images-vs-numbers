@@ -1,0 +1,11 @@
+representation,masked,fraction_samples_indicator_out_of_range,indicator_min,indicator_max
+B,none,0.0,0.0,1.0
+B,bars 1-5,0.0,0.0,1.0
+B,bars 6-10,0.0,0.0,1.0
+B,bars 11-15,0.0,0.0,1.0
+B,bars 16-20 (most recent),0.0,0.0,1.0
+Bx,none,0.0,0.0,1.0
+Bx,bars 1-5,0.0,0.0,1.0
+Bx,bars 6-10,0.0,0.0,1.0
+Bx,bars 11-15,0.0,0.0,1.0
+Bx,bars 16-20 (most recent),0.0,0.0,1.0

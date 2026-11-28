@@ -1,0 +1,38 @@
+{
+  "quick": false,
+  "horizons": [
+    10,
+    20,
+    30,
+    50,
+    100
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "max_epochs": 30,
+  "patience": 5,
+  "batch": 256,
+  "learning_rate": 0.001,
+  "max_samples_per_split": null,
+  "n_expected_training_runs": 180,
+  "model_selection_metric": "validation_macro_f1",
+  "train_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "validation_days": [
+    7
+  ],
+  "test_days": [
+    8,
+    9,
+    10
+  ]
+}

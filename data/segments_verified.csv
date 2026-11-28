@@ -1,0 +1,51 @@
+file,start,stop,stock,day,split,source_note
+Train_Dst_NoAuction_DecPre_CF_7.txt,0,3454,1,1,train,exact match of all 40 features + 5 labels with stock block 1 of Train_Dst_NoAuction_DecPre_CF_1.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,3454,8533,1,2,train,exact match of all 40 features + 5 labels with stock block 1 of Test_Dst_NoAuction_DecPre_CF_1.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,8533,12436,1,3,train,exact match of all 40 features + 5 labels with stock block 1 of Test_Dst_NoAuction_DecPre_CF_2.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,12436,15242,1,4,train,exact match of all 40 features + 5 labels with stock block 1 of Test_Dst_NoAuction_DecPre_CF_3.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,15242,18272,1,5,train,exact match of all 40 features + 5 labels with stock block 1 of Test_Dst_NoAuction_DecPre_CF_4.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,18272,20535,1,6,train,exact match of all 40 features + 5 labels with stock block 1 of Test_Dst_NoAuction_DecPre_CF_5.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,20535,23336,1,7,val,exact match of all 40 features + 5 labels with stock block 1 of Test_Dst_NoAuction_DecPre_CF_6.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,23336,29654,2,1,train,exact match of all 40 features + 5 labels with stock block 2 of Train_Dst_NoAuction_DecPre_CF_1.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,29654,35776,2,2,train,exact match of all 40 features + 5 labels with stock block 2 of Test_Dst_NoAuction_DecPre_CF_1.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,35776,41187,2,3,train,exact match of all 40 features + 5 labels with stock block 2 of Test_Dst_NoAuction_DecPre_CF_2.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,41187,48179,2,4,train,exact match of all 40 features + 5 labels with stock block 2 of Test_Dst_NoAuction_DecPre_CF_3.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,48179,54907,2,5,train,exact match of all 40 features + 5 labels with stock block 2 of Test_Dst_NoAuction_DecPre_CF_4.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,54907,61150,2,6,train,exact match of all 40 features + 5 labels with stock block 2 of Test_Dst_NoAuction_DecPre_CF_5.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,61150,68210,2,7,val,exact match of all 40 features + 5 labels with stock block 2 of Test_Dst_NoAuction_DecPre_CF_6.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,68210,73132,3,1,train,exact match of all 40 features + 5 labels with stock block 3 of Train_Dst_NoAuction_DecPre_CF_1.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,73132,79097,3,2,train,exact match of all 40 features + 5 labels with stock block 3 of Test_Dst_NoAuction_DecPre_CF_1.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,79097,83124,3,3,train,exact match of all 40 features + 5 labels with stock block 3 of Test_Dst_NoAuction_DecPre_CF_2.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,83124,88466,3,4,train,exact match of all 40 features + 5 labels with stock block 3 of Test_Dst_NoAuction_DecPre_CF_3.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,88466,94412,3,5,train,exact match of all 40 features + 5 labels with stock block 3 of Test_Dst_NoAuction_DecPre_CF_4.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,94412,100019,3,6,train,exact match of all 40 features + 5 labels with stock block 3 of Test_Dst_NoAuction_DecPre_CF_5.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,100019,106759,3,7,val,exact match of all 40 features + 5 labels with stock block 3 of Test_Dst_NoAuction_DecPre_CF_6.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,106759,117478,4,1,train,exact match of all 40 features + 5 labels with stock block 4 of Train_Dst_NoAuction_DecPre_CF_1.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,117478,124190,4,2,train,exact match of all 40 features + 5 labels with stock block 4 of Test_Dst_NoAuction_DecPre_CF_1.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,124190,129376,4,3,train,exact match of all 40 features + 5 labels with stock block 4 of Test_Dst_NoAuction_DecPre_CF_2.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,129376,140195,4,4,train,exact match of all 40 features + 5 labels with stock block 4 of Test_Dst_NoAuction_DecPre_CF_3.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,140195,146573,4,5,train,exact match of all 40 features + 5 labels with stock block 4 of Test_Dst_NoAuction_DecPre_CF_4.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,146573,153580,4,6,train,exact match of all 40 features + 5 labels with stock block 4 of Test_Dst_NoAuction_DecPre_CF_5.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,153580,161434,4,7,val,exact match of all 40 features + 5 labels with stock block 4 of Test_Dst_NoAuction_DecPre_CF_6.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,161434,175533,5,1,train,exact match of all 40 features + 5 labels with stock block 5 of Train_Dst_NoAuction_DecPre_CF_1.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,175533,190052,5,2,train,exact match of all 40 features + 5 labels with stock block 5 of Test_Dst_NoAuction_DecPre_CF_1.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,190052,200060,5,3,train,exact match of all 40 features + 5 labels with stock block 5 of Test_Dst_NoAuction_DecPre_CF_2.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,200060,211124,5,4,train,exact match of all 40 features + 5 labels with stock block 5 of Test_Dst_NoAuction_DecPre_CF_3.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,211124,223827,5,5,train,exact match of all 40 features + 5 labels with stock block 5 of Test_Dst_NoAuction_DecPre_CF_4.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,223827,241859,5,6,train,exact match of all 40 features + 5 labels with stock block 5 of Test_Dst_NoAuction_DecPre_CF_5.txt
+Train_Dst_NoAuction_DecPre_CF_7.txt,241859,254750,5,7,val,exact match of all 40 features + 5 labels with stock block 5 of Test_Dst_NoAuction_DecPre_CF_6.txt
+Test_Dst_NoAuction_DecPre_CF_7.txt,0,2647,1,8,test,Test_Dst_NoAuction_DecPre_CF_7.txt is day 8; stock block 1 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_7.txt,2647,11309,2,8,test,Test_Dst_NoAuction_DecPre_CF_7.txt is day 8; stock block 2 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_7.txt,11309,19900,3,8,test,Test_Dst_NoAuction_DecPre_CF_7.txt is day 8; stock block 3 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_7.txt,19900,33129,4,8,test,Test_Dst_NoAuction_DecPre_CF_7.txt is day 8; stock block 4 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_7.txt,33129,55478,5,8,test,Test_Dst_NoAuction_DecPre_CF_7.txt is day 8; stock block 5 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_8.txt,0,1873,1,9,test,Test_Dst_NoAuction_DecPre_CF_8.txt is day 9; stock block 1 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_8.txt,1873,11144,2,9,test,Test_Dst_NoAuction_DecPre_CF_8.txt is day 9; stock block 2 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_8.txt,11144,21180,3,9,test,Test_Dst_NoAuction_DecPre_CF_8.txt is day 9; stock block 3 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_8.txt,21180,34060,4,9,test,Test_Dst_NoAuction_DecPre_CF_8.txt is day 9; stock block 4 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_8.txt,34060,52172,5,9,test,Test_Dst_NoAuction_DecPre_CF_8.txt is day 9; stock block 5 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_9.txt,0,1888,1,10,test,Test_Dst_NoAuction_DecPre_CF_9.txt is day 10; stock block 1 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_9.txt,1888,7016,2,10,test,Test_Dst_NoAuction_DecPre_CF_9.txt is day 10; stock block 2 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_9.txt,7016,12738,3,10,test,Test_Dst_NoAuction_DecPre_CF_9.txt is day 10; stock block 3 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_9.txt,12738,18559,4,10,test,Test_Dst_NoAuction_DecPre_CF_9.txt is day 10; stock block 4 (log mid-price jump > 5%)
+Test_Dst_NoAuction_DecPre_CF_9.txt,18559,31937,5,10,test,Test_Dst_NoAuction_DecPre_CF_9.txt is day 10; stock block 5 (log mid-price jump > 5%)

@@ -1,0 +1,3 @@
+representation,n_samples,matching_pixels_fraction,exact_images_fraction,worst_image_pixel_match
+B,3000,0.9985991319444445,0.721,0.9708333333333333
+Bx,3000,0.9975258680555555,0.483,0.9697916666666667

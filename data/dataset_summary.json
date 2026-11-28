@@ -1,0 +1,207 @@
+{
+ "config": {
+  "window": 100,
+  "group": 5,
+  "height": 64,
+  "bar_width": 3,
+  "ma_bars": 20,
+  "stride": 5,
+  "future_guard": 100,
+  "n_bars": 20,
+  "width": 60,
+  "history": 195,
+  "price_series": "best bid (col 2)",
+  "horizons": [
+   10,
+   20,
+   30,
+   50,
+   100
+  ],
+  "class_order": [
+   "Up",
+   "Stationary",
+   "Down"
+  ]
+ },
+ "manifest": "segments_verified.csv",
+ "source_sha256": {
+  "Test_Dst_NoAuction_DecPre_CF_7.txt": "1acd92e13df8f499aa9475729e1d54455db1ab37894616d0c582cdd012351273",
+  "Test_Dst_NoAuction_DecPre_CF_8.txt": "950559383a3cf823fd373e6573434cc00c94b9bceac77fe5ee9f1adb38e1abb2",
+  "Test_Dst_NoAuction_DecPre_CF_9.txt": "c09785b0aed0825ad566f8fe33a3b7d8c3fbb8993856d162976cb4e1c410aca0",
+  "Train_Dst_NoAuction_DecPre_CF_7.txt": "11af4bbcf26f08a43a436c43619bdf772f552870d54a3b06de7b5344957279fc"
+ },
+ "splits": {
+  "train": {
+   "samples": 41726,
+   "by_stock_day": {
+    "stock1_day1": 632,
+    "stock1_day2": 957,
+    "stock1_day3": 722,
+    "stock1_day4": 503,
+    "stock1_day5": 548,
+    "stock1_day6": 394,
+    "stock2_day1": 1205,
+    "stock2_day2": 1166,
+    "stock2_day3": 1024,
+    "stock2_day4": 1340,
+    "stock2_day5": 1287,
+    "stock2_day6": 1190,
+    "stock3_day1": 926,
+    "stock3_day2": 1135,
+    "stock3_day3": 747,
+    "stock3_day4": 1010,
+    "stock3_day5": 1131,
+    "stock3_day6": 1063,
+    "stock4_day1": 2085,
+    "stock4_day2": 1284,
+    "stock4_day3": 979,
+    "stock4_day4": 2105,
+    "stock4_day5": 1217,
+    "stock4_day6": 1343,
+    "stock5_day1": 2761,
+    "stock5_day2": 2845,
+    "stock5_day3": 1943,
+    "stock5_day4": 2154,
+    "stock5_day5": 2482,
+    "stock5_day6": 3548
+   },
+   "label_counts": {
+    "k10": {
+     "Up": 8059,
+     "Stationary": 25480,
+     "Down": 8187
+    },
+    "k20": {
+     "Up": 10386,
+     "Stationary": 20875,
+     "Down": 10465
+    },
+    "k30": {
+     "Up": 12024,
+     "Stationary": 17649,
+     "Down": 12053
+    },
+    "k50": {
+     "Up": 14299,
+     "Stationary": 13436,
+     "Down": 13991
+    },
+    "k100": {
+     "Up": 17033,
+     "Stationary": 8165,
+     "Down": 16528
+    }
+   }
+  },
+  "val": {
+   "samples": 7178,
+   "by_stock_day": {
+    "stock1_day7": 502,
+    "stock2_day7": 1354,
+    "stock3_day7": 1290,
+    "stock4_day7": 1512,
+    "stock5_day7": 2520
+   },
+   "label_counts": {
+    "k10": {
+     "Up": 1502,
+     "Stationary": 4202,
+     "Down": 1474
+    },
+    "k20": {
+     "Up": 1938,
+     "Stationary": 3376,
+     "Down": 1864
+    },
+    "k30": {
+     "Up": 2213,
+     "Stationary": 2851,
+     "Down": 2114
+    },
+    "k50": {
+     "Up": 2625,
+     "Stationary": 2025,
+     "Down": 2528
+    },
+    "k100": {
+     "Up": 3021,
+     "Stationary": 1203,
+     "Down": 2954
+    }
+   }
+  },
+  "test": {
+   "samples": 27041,
+   "by_stock_day": {
+    "stock1_day8": 471,
+    "stock2_day8": 1674,
+    "stock3_day8": 1660,
+    "stock4_day8": 2587,
+    "stock5_day8": 4411,
+    "stock1_day9": 316,
+    "stock2_day9": 1796,
+    "stock3_day9": 1949,
+    "stock4_day9": 2518,
+    "stock5_day9": 3564,
+    "stock1_day10": 319,
+    "stock2_day10": 967,
+    "stock3_day10": 1086,
+    "stock4_day10": 1106,
+    "stock5_day10": 2617
+   },
+   "label_counts": {
+    "k10": {
+     "Up": 4067,
+     "Stationary": 19162,
+     "Down": 3812
+    },
+    "k20": {
+     "Up": 5251,
+     "Stationary": 16875,
+     "Down": 4915
+    },
+    "k30": {
+     "Up": 6106,
+     "Stationary": 15308,
+     "Down": 5627
+    },
+    "k50": {
+     "Up": 7350,
+     "Stationary": 12903,
+     "Down": 6788
+    },
+    "k100": {
+     "Up": 9188,
+     "Stationary": 9393,
+     "Down": 8460
+    }
+   }
+  }
+ },
+ "checks": {
+  "windows_outside_one_stock_day_or_without_label_future": 0,
+  "windows_in_wrong_split": 0,
+  "stored_label_differs_from_source_label_at_endpoint": 0,
+  "days_per_split": {
+   "train": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "val": [
+    7
+   ],
+   "test": [
+    8,
+    9,
+    10
+   ]
+  },
+  "images_and_numbers_share_index": true,
+  "normalisation": "per-window min-max over the observed bars (and MA for B, expanding mean for Bx; log book sizes for C); no future values"
+ }
+}

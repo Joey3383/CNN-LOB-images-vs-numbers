@@ -1,0 +1,28 @@
+{
+  "run_id": "20261122T160853Z_2bae64b2",
+  "status": "complete",
+  "output_directory": "visual_analysis",
+  "horizons": [
+    10,
+    100
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "representations": [
+    "A",
+    "B",
+    "Bx",
+    "C"
+  ],
+  "checkpoint_checks": 72,
+  "min_checkpoint_prediction_agreement": 0.9992603823823083,
+  "max_checkpoint_macro_f1_drift": 0.0002844208636294532,
+  "masking_samples": 3000,
+  "masked_rows": 360,
+  "macro_f1_reference": "unmodified original saved image/numeric arrays",
+  "preselection": "B rolling-MA counterfactual must fit in [0,1]",
+  "analysis_caveat": "post-hoc out-of-distribution sensitivity, not causal effect"
+}

@@ -1,0 +1,8 @@
+{
+  "total_test_samples": 27041,
+  "eligible_without_indicator_saturation": 24839,
+  "excluded_due_to_B_indicator_saturation": 2202,
+  "masking_sample_count": 3000,
+  "sample_selection_seed": 3,
+  "rule": "Eligibility depends only on normalized B input; all representations use same IDs."
+}

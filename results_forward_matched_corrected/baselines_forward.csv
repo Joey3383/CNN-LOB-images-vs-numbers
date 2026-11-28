@@ -1,0 +1,21 @@
+baseline,k,test_macro_f1
+Majority class,10,0.3006665989916421
+Momentum rule,10,0.34640913412404695
+Logistic regression - numbers A,10,0.33512264627020766
+Logistic regression - numbers B,10,0.34051545443639447
+Majority class,20,0.27571150773857284
+Momentum rule,20,0.3785456305409765
+Logistic regression - numbers A,20,0.3835690645836764
+Logistic regression - numbers B,20,0.3856392222183196
+Majority class,30,0.25453797265785744
+Momentum rule,30,0.3999112402755011
+Logistic regression - numbers A,30,0.4080989462752536
+Logistic regression - numbers B,30,0.4095209607080014
+Majority class,50,0.22098609771976233
+Momentum rule,50,0.4165506778848929
+Logistic regression - numbers A,50,0.422518731980107
+Logistic regression - numbers B,50,0.42689814320947533
+Majority class,100,0.1685501920366942
+Momentum rule,100,0.443181068783339
+Logistic regression - numbers A,100,0.4266170834266365
+Logistic regression - numbers B,100,0.42850810166694897

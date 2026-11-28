@@ -1,0 +1,11 @@
+{
+  "label_version": "forward_matched_integer_half_ticks_v2",
+  "sha256_labels": "8f6415dcb118d76533dc8082171ba57be9b4fe7125b15b648fb46dfb1a86d448",
+  "h_rows": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ]
+}

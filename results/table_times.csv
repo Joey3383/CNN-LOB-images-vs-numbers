@@ -1,0 +1,13 @@
+,params,best_epoch,train_s,s_per_epoch,test_ms_per_1000,device
+Image A - CNN2D,156675.0,10.47,84.0,5.43,34.59,cuda
+Numbers A - CNN1D,128835.0,8.6,4.61,0.34,1.61,cuda
+Numbers A - CNN2D,156675.0,7.4,4.57,0.37,1.44,cuda
+Image B - CNN2D,156675.0,8.33,72.31,5.43,34.66,cuda
+Numbers B - CNN1D,129027.0,7.67,4.24,0.33,1.62,cuda
+Numbers B - CNN2D,156675.0,7.4,4.59,0.37,1.81,cuda
+Image B' - CNN2D,156675.0,10.8,85.77,5.43,34.67,cuda
+Numbers B' - CNN1D,129027.0,7.4,4.04,0.33,1.61,cuda
+Numbers B' - CNN2D,156675.0,8.27,4.86,0.37,1.79,cuda
+Image C - CNN2D,156675.0,6.8,61.02,5.17,33.04,cuda
+Numbers C - CNN1D,131907.0,5.53,3.57,0.34,1.77,cuda
+Numbers C - CNN2D,156675.0,9.4,9.99,0.69,4.19,cuda
