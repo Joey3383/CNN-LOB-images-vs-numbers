@@ -43,10 +43,10 @@ where the models look (Grad-CAM, temporal masking) and how reliable the differen
 │   └── temporal_masking.py                #   masking procedure shared by notebooks 3, 4 and 5
 │
 ├── data/                                  # generated dataset (output of notebook 1)
-├── results/                               # notebook 2: tables and figures, official labels
+├── results/                               # notebook 2: tables, figures, one JSON per run (official labels)
 ├── visual_analysis/                       # notebook 3: Grad-CAM, activation maps, masking
-├── results_forward/                       # notebook 4: bootstrap + forward labels (long horizons)
-├── results_forward_matched_corrected/     # notebook 5: forward labels (matched horizons) + label analysis
+├── results_forward/                       # notebook 4: bootstrap, forward labels (long horizons), one JSON per run
+├── results_forward_matched_corrected/     # notebook 5: forward labels (matched horizons), label analysis, one JSON per run
 │
 ├── hpc/                                   # SLURM scripts for the Bocconi HPC (notebooks 2-5)
 ├── requirements.txt
@@ -85,8 +85,27 @@ and bid prices and sizes and the official labels (Up / Stationary / Down) for k 
 | C | 60×60 | 20×20 | log order-book sizes, 10 ask + 10 bid levels |
 
 `data/` contains the generated dataset (`train/val/test.npz` with all images, numbers, labels and metadata,
-the per-sample index files, the verified stock/day manifest with SHA-256 of the source files, `mid_prices.npz`
-and the forward labels of notebook 4). Notebook 5 writes its labels to `data/labels_forward_matched_corrected.npz`.
+the per-sample index files, the verified stock/day manifest with SHA-256 of the source files, `mid_prices.npz`,
+the forward labels of notebook 4 (`labels_forward.npz`) and of notebook 5 (`labels_forward_matched_corrected.npz`,
+with its diagnostics in `labels_forward_matched_corrected_summary.json`). The fingerprint of the notebook 5 labels
+is stored in `results_forward_matched_corrected/label_manifest.json`.
+
+### Raw data (needed only to rebuild `data/` with notebook 1)
+
+The raw files are not in this repository. Download the FI-2010 benchmark from Fairdata
+(https://etsin.fairdata.fi/dataset/73eb48d7-4dbc-4a10-a52a-da745b47a649), open the folder
+`NoAuction/3.NoAuction_DecPre` and copy these 11 files into a folder `FI2010_raw/` in the repository root,
+next to the notebooks:
+
+```
+FI2010_raw/
+├── Train_Dst_NoAuction_DecPre_CF_1.txt      # day 1
+├── Train_Dst_NoAuction_DecPre_CF_7.txt      # days 1-7 (used for training and validation samples)
+└── Test_Dst_NoAuction_DecPre_CF_1.txt ... Test_Dst_NoAuction_DecPre_CF_9.txt   # day k+1 (days 8-10 = CF_7, CF_8, CF_9)
+```
+
+`data/segments_verified.sha256.txt` lists the SHA-256 of the 11 expected files, so you can check that you
+downloaded exactly the same version. `FI2010_raw/` is excluded by `.gitignore`.
 
 ## Setup
 
@@ -100,9 +119,8 @@ pip install -r requirements.txt
 
 ## How to reproduce
 
-1. **Data (notebook 1, optional).** `data/` is already included. To rebuild it, download FI-2010 and put the 11
-   files of `NoAuction/3.NoAuction_DecPre` in a folder `FI2010_raw/` next to the notebooks, then run notebook 1
-   (about 6 minutes on CPU). `data/segments_verified.sha256.txt` lists the SHA-256 of the expected source files.
+1. **Data (notebook 1, optional).** `data/` is already included. To rebuild it, put the raw files in `FI2010_raw/`
+   (see "Raw data" above) and run notebook 1 (about 6 minutes on CPU).
 2. **Main experiment (notebook 2, GPU).** 180 trainings, about 1.5-2 hours on one GPU.
 3. **Visual analysis (notebook 3).** Needs the model checkpoints written by notebook 2.
 4. **Robustness (notebooks 4 and 5, GPU).** 180 trainings each; notebook 5 also reads the outputs of notebooks 3 and 4.
@@ -125,9 +143,14 @@ use training data only; validation is used only for early stopping and for tunin
 set is used once. Notebook 3 checks that the reloaded checkpoints reproduce the notebook 2 test results
 (largest macro-F1 difference 0.0003). Small differences can still arise from GPU non-determinism.
 
-**Large files not included.** Model checkpoints, per-sample predictions and per-run JSON files (about 600 MB) are
-recreated by notebooks 2, 4 and 5. They are needed only to re-run notebook 3 and the bootstrap cells without
-retraining. All their numbers are summarised in the tables of the result folders and in the notebook outputs.
+**Per-run results.** Every training run has its own JSON file in the result folders (`<model>_k<horizon>_s<seed>.json`,
+180 per folder): configuration, training history, validation and test metrics, per-class scores and confusion
+matrices. The notebooks rebuild their tables from these files.
+
+**Large files not included.** Model checkpoints and per-sample predictions (about 550 MB) are recreated by
+notebooks 2, 4 and 5. They are needed only to re-run notebook 3 and the bootstrap cells without retraining.
+Note: if the JSON files of a run are present without its checkpoint and predictions, notebooks 2 and 5 retrain
+that run, while notebook 4 skips it only if its test predictions exist.
 
 ## Results
 

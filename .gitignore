@@ -1,7 +1,6 @@
-# Large files recreated by notebooks 2, 4 and 5 (about 600 MB)
+# Large files recreated by notebooks 2, 4 and 5 (about 550 MB)
 **/checkpoints/
 **/predictions/
-results*/*_k*_s*.json
 
 # Raw FI-2010 files (download separately, see README)
 FI2010_raw/
