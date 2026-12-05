@@ -17,7 +17,7 @@ where the models look (Grad-CAM, temporal masking) and how reliable the differen
 **Main findings.**
 - Image CNNs are competitive but **not consistently better** than the same numbers: the differences are small,
   change sign with the horizon and the target, and images take about 15-20 times longer to train.
-- Image and numerical models take their information from the same place: **the most recent bars** of the window.
+- Image and numerical models are both mainly sensitive to the same part of the input: **the most recent bars** of the window (this does not imply that they learn the same patterns).
 - This dependence is much stronger with the official FI-2010 labels than with forward-only labels, which suggests
   that the official labels are closely tied to the price move already visible at the end of the window
   (a hypothesis: the exact FI-2010 labelling procedure could not be reconstructed).
